@@ -16,7 +16,17 @@ const userSchema = new Schema({
         type: String,
         required: true,
         trim: true
-    }
+    },
+    availableStartTime: {
+        type: String,
+        required: false,
+        trim: true
+    },
+    availableEndTime: {
+        type: String,
+        required: false,
+        trim: true
+    },
 }, { timestamps: true });
 
 const userModel = model("User", userSchema);

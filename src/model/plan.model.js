@@ -16,18 +16,8 @@ const planSchema = new Schema({
         ref: "User",
         required: true
     },
-    priceAdded: {
+    price: {
         type: Number,
-        required: true,
-        trim: true
-    },
-    availableStartTime: {
-        type: String,
-        required: true,
-        trim: true
-    },
-    availableEndTime: {
-        type: String,
         required: true,
         trim: true
     },
